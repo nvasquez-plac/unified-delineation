@@ -115,13 +115,13 @@ dem_max_cells = 30000000
 
 hydrosheds_directory = "/work/comphyd_lab/data/geospatial-data/HydroSHEDSv2"
 
-hydrosheds_region = "north-america"
+hydrosheds_region = "south-america"
 hydrosheds_resolution = "1s"
 hydrosheds_version = "v2r0"
 
-hydrosheds_accumulation_file = "north-america_ACC_1s_v2r0.tif"
-hydrosheds_river_file = "north-america_RIV_1s_v2r0.gpkg"
-hydrosheds_basin_file = "north-america_BAS_1s_v2r0.gpkg"
+hydrosheds_accumulation_file = "south-america_ACC_1s_v2r0.tif"
+hydrosheds_river_file = "south-america_RIV_1s_v2r0.gpkg"
+hydrosheds_basin_file = "south-america_BAS_1s_v2r0.gpkg"
 
 hydrosheds_snap_radius_m = 300
 
@@ -154,7 +154,7 @@ slope = "Slope"
 # ============================================================
 
 [output]
-output_directory = "/work/comphyd_lab/users/arman.haddadchi/unified_delineation_code/outputs"
+output_directory = "/work/comphyd_lab/share/dataset_develop/camels_southAmer/basin_delineation/outputs"
 
 write_shapefiles = true
 write_geopackage = true
@@ -188,7 +188,7 @@ check_catchment_coverage = true
 # ============================================================
 
 [overlay]
-overlay_check = true
+overlay_check = false
 
 # Existing delineation to compare against
 overlay_shapefile_directory = "/work/comphyd_lab/users/arman.haddadchi/SagehenCk/data/CWARHM"
